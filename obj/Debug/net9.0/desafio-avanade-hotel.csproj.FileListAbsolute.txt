@@ -1,0 +1,14 @@
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.AssemblyInfoInputs.cache
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.AssemblyInfo.cs
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.csproj.CoreCompileInputs.cache
+/home/gabriel/desafio-avanade-hotel/bin/Debug/net9.0/desafio-avanade-hotel
+/home/gabriel/desafio-avanade-hotel/bin/Debug/net9.0/desafio-avanade-hotel.deps.json
+/home/gabriel/desafio-avanade-hotel/bin/Debug/net9.0/desafio-avanade-hotel.runtimeconfig.json
+/home/gabriel/desafio-avanade-hotel/bin/Debug/net9.0/desafio-avanade-hotel.dll
+/home/gabriel/desafio-avanade-hotel/bin/Debug/net9.0/desafio-avanade-hotel.pdb
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.dll
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/refint/desafio-avanade-hotel.dll
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.pdb
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/desafio-avanade-hotel.genruntimeconfig.cache
+/home/gabriel/desafio-avanade-hotel/obj/Debug/net9.0/ref/desafio-avanade-hotel.dll
